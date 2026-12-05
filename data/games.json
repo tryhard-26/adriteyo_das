@@ -651,24 +651,24 @@
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1845910/library_600x900.jpg"
   },
   {
-    "title": "Baldur's Gate 3",
-    "rating": 9.5,
-    "studio": "Larian Studios",
-    "year": 2023,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg"
-  },
-  {
-    "title": "Portal 2",
-    "rating": 9.3,
-    "studio": "Valve",
-    "year": 2011,
-    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/library_600x900.jpg"
-  },
-  {
     "title": "Control",
     "rating": 8.6,
     "studio": "Remedy Entertainment",
     "year": 2019,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/870780/library_600x900.jpg"
+  },
+  {
+    "title": "Assassin's Creed Brotherhood",
+    "rating": 8.9,
+    "studio": "Ubisoft Montreal",
+    "year": 2010,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/48190/library_600x900.jpg"
+  },
+  {
+    "title": "Assassin's Creed Revelations",
+    "rating": 8.3,
+    "studio": "Ubisoft Montreal",
+    "year": 2011,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/201870/header.jpg"
   }
 ]

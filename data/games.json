@@ -649,5 +649,26 @@
     "studio": "BioWare",
     "year": 2024,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1845910/library_600x900.jpg"
+  },
+  {
+    "title": "Baldur's Gate 3",
+    "rating": 9.5,
+    "studio": "Larian Studios",
+    "year": 2023,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg"
+  },
+  {
+    "title": "Portal 2",
+    "rating": 9.3,
+    "studio": "Valve",
+    "year": 2011,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/620/library_600x900.jpg"
+  },
+  {
+    "title": "Control",
+    "rating": 8.6,
+    "studio": "Remedy Entertainment",
+    "year": 2019,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/870780/library_600x900.jpg"
   }
 ]

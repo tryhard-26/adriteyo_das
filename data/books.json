@@ -166,5 +166,138 @@
     "rating": 6.6,
     "year": 2011,
     "cover": "https://covers.openlibrary.org/b/id/13274634-L.jpg"
+  },
+  {
+    "title": "The Dark Forest",
+    "author": "Cixin Liu",
+    "rating": 9.2,
+    "year": 2008,
+    "cover": "https://covers.openlibrary.org/b/id/10526598-L.jpg"
+  },
+  {
+    "title": "Children of Time",
+    "author": "Adrian Tchaikovsky",
+    "rating": 9.1,
+    "year": 2015,
+    "cover": "https://covers.openlibrary.org/b/id/8264706-L.jpg"
+  },
+  {
+    "title": "Rendezvous with Rama",
+    "author": "Arthur C. Clarke",
+    "rating": 9.0,
+    "year": 1973,
+    "cover": "https://covers.openlibrary.org/b/id/13472608-L.jpg"
+  },
+  {
+    "title": "Death's End",
+    "author": "Cixin Liu",
+    "rating": 9.0,
+    "year": 2010,
+    "cover": "https://covers.openlibrary.org/b/id/7893958-L.jpg"
+  },
+  {
+    "title": "Blindsight",
+    "author": "Peter Watts",
+    "rating": 8.9,
+    "year": 2006,
+    "cover": "https://covers.openlibrary.org/b/id/524560-L.jpg"
+  },
+  {
+    "title": "Childhood's End",
+    "author": "Arthur C. Clarke",
+    "rating": 8.8,
+    "year": 1953,
+    "cover": "https://covers.openlibrary.org/b/id/210200-L.jpg"
+  },
+  {
+    "title": "Seveneves",
+    "author": "Neal Stephenson",
+    "rating": 8.4,
+    "year": 2015,
+    "cover": "https://covers.openlibrary.org/b/id/9295719-L.jpg"
+  },
+  {
+    "title": "Ringworld",
+    "author": "Larry Niven",
+    "rating": 8.2,
+    "year": 1970,
+    "cover": "https://covers.openlibrary.org/b/id/8999878-L.jpg"
+  },
+  {
+    "title": "Shogun",
+    "author": "James Clavell",
+    "rating": 9.3,
+    "year": 1975,
+    "cover": "https://covers.openlibrary.org/b/id/2394441-L.jpg"
+  },
+  {
+    "title": "The Pillars of the Earth",
+    "author": "Ken Follett",
+    "rating": 9.1,
+    "year": 1989,
+    "cover": "https://covers.openlibrary.org/b/id/9269909-L.jpg"
+  },
+  {
+    "title": "All the Light We Cannot See",
+    "author": "Anthony Doerr",
+    "rating": 9.0,
+    "year": 2014,
+    "cover": "https://covers.openlibrary.org/b/id/14559680-L.jpg"
+  },
+  {
+    "title": "I, Claudius",
+    "author": "Robert Graves",
+    "rating": 8.8,
+    "year": 1934,
+    "cover": "https://covers.openlibrary.org/b/id/14656260-L.jpg"
+  },
+  {
+    "title": "Baudolino",
+    "author": "Umberto Eco",
+    "rating": 8.6,
+    "year": 2000,
+    "cover": "https://covers.openlibrary.org/b/id/1049167-L.jpg"
+  },
+  {
+    "title": "The Way of Kings",
+    "author": "Brandon Sanderson",
+    "rating": 9.3,
+    "year": 2010,
+    "cover": "https://covers.openlibrary.org/b/id/14658316-L.jpg"
+  },
+  {
+    "title": "A Game of Thrones",
+    "author": "George R.R. Martin",
+    "rating": 9.2,
+    "year": 1996,
+    "cover": "https://covers.openlibrary.org/b/id/9269962-L.jpg"
+  },
+  {
+    "title": "The Name of the Wind",
+    "author": "Patrick Rothfuss",
+    "rating": 9.1,
+    "year": 2007,
+    "cover": "https://covers.openlibrary.org/b/id/11480483-L.jpg"
+  },
+  {
+    "title": "Mistborn: The Final Empire",
+    "author": "Brandon Sanderson",
+    "rating": 9.0,
+    "year": 2006,
+    "cover": "https://covers.openlibrary.org/b/id/14658160-L.jpg"
+  },
+  {
+    "title": "The Silmarillion",
+    "author": "J.R.R. Tolkien",
+    "rating": 8.9,
+    "year": 1977,
+    "cover": "https://covers.openlibrary.org/b/id/14627042-L.jpg"
+  },
+  {
+    "title": "The Battle of the Labyrinth",
+    "author": "Rick Riordan",
+    "rating": 8.9,
+    "year": 2008,
+    "cover": "https://covers.openlibrary.org/b/id/6274739-L.jpg"
   }
 ]

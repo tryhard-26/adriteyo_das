@@ -1,0 +1,27 @@
+{{ define "main" }}
+<header class="media-index__head">
+  <p class="hero__eyebrow">/games</p>
+  <h1 class="hero__name hero__name--small">Games</h1>
+  <p class="section__lede">Games I've played and rated out of 10, sorted by rating.</p>
+</header>
+
+<section class="section reveal" aria-labelledby="games-list-heading">
+  <h2 class="sr-only" id="games-list-heading">Rated Games</h2>
+  <div class="media-grid">
+    {{ range sort hugo.Data.games "rating" "desc" }}
+    <article class="media-card">
+      <div class="media-card__cover">
+        <img src="{{ .poster }}" alt="{{ .title }} poster" loading="lazy" decoding="async">
+        <span class="media-card__rating">{{ printf "%.1f" .rating }}<span>/10</span></span>
+      </div>
+      <div class="media-card__body">
+        <h3 class="media-card__title">{{ .title }}</h3>
+        <p class="media-card__meta">{{ .studio }} · {{ .year }}</p>
+      </div>
+    </article>
+    {{ end }}
+  </div>
+</section>
+
+<a class="text-link" href="{{ "#top" | relURL }}">← Return to portfolio</a>
+{{ end }}

@@ -1,0 +1,170 @@
+[
+  {
+    "title": "Project Hail Mary",
+    "author": "Andy Weir",
+    "rating": 9.8,
+    "year": 2021,
+    "cover": "https://covers.openlibrary.org/b/id/11200092-L.jpg"
+  },
+  {
+    "title": "The Name of the Rose",
+    "author": "Umberto Eco",
+    "rating": 9.5,
+    "year": 1980,
+    "cover": "https://covers.openlibrary.org/b/id/15023290-L.jpg"
+  },
+  {
+    "title": "Prey",
+    "author": "Michael Crichton",
+    "rating": 9.5,
+    "year": 2002,
+    "cover": "https://covers.openlibrary.org/b/id/10984324-L.jpg"
+  },
+  {
+    "title": "The Return of the King",
+    "author": "J.R.R. Tolkien",
+    "rating": 9.5,
+    "year": 1955,
+    "cover": "https://covers.openlibrary.org/b/id/14627062-L.jpg"
+  },
+  {
+    "title": "The Fellowship of the Ring",
+    "author": "J.R.R. Tolkien",
+    "rating": 9.4,
+    "year": 1954,
+    "cover": "https://covers.openlibrary.org/b/id/14627060-L.jpg"
+  },
+  {
+    "title": "The Two Towers",
+    "author": "J.R.R. Tolkien",
+    "rating": 9.3,
+    "year": 1954,
+    "cover": "https://covers.openlibrary.org/b/id/14627564-L.jpg"
+  },
+  {
+    "title": "The Martian",
+    "author": "Andy Weir",
+    "rating": 9.3,
+    "year": 2011,
+    "cover": "https://covers.openlibrary.org/b/id/11447888-L.jpg"
+  },
+  {
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "rating": 9.2,
+    "year": 1937,
+    "cover": "https://covers.openlibrary.org/b/id/14627509-L.jpg"
+  },
+  {
+    "title": "Jurassic Park",
+    "author": "Michael Crichton",
+    "rating": 9.2,
+    "year": 1990,
+    "cover": "https://covers.openlibrary.org/b/id/12882940-L.jpg"
+  },
+  {
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "rating": 9.2,
+    "year": 1965,
+    "cover": "https://covers.openlibrary.org/b/id/11481354-L.jpg"
+  },
+  {
+    "title": "The Andromeda Strain",
+    "author": "Michael Crichton",
+    "rating": 9.1,
+    "year": 1969,
+    "cover": "https://covers.openlibrary.org/b/id/9330577-L.jpg"
+  },
+  {
+    "title": "The Last Olympian",
+    "author": "Rick Riordan",
+    "rating": 9.1,
+    "year": 2009,
+    "cover": "https://covers.openlibrary.org/b/id/6624107-L.jpg"
+  },
+  {
+    "title": "Ender's Game",
+    "author": "Orson Scott Card",
+    "rating": 8.9,
+    "year": 1985,
+    "cover": "https://covers.openlibrary.org/b/id/12996033-L.jpg"
+  },
+  {
+    "title": "Foundation",
+    "author": "Isaac Asimov",
+    "rating": 8.8,
+    "year": 1951,
+    "cover": "https://covers.openlibrary.org/b/id/14612610-L.jpg"
+  },
+  {
+    "title": "The Lightning Thief",
+    "author": "Rick Riordan",
+    "rating": 8.8,
+    "year": 2005,
+    "cover": "https://covers.openlibrary.org/b/id/7239831-L.jpg"
+  },
+  {
+    "title": "The Three-Body Problem",
+    "author": "Cixin Liu",
+    "rating": 8.7,
+    "year": 2008,
+    "cover": "https://covers.openlibrary.org/b/id/10526598-L.jpg"
+  },
+  {
+    "title": "Sphere",
+    "author": "Michael Crichton",
+    "rating": 8.6,
+    "year": 1987,
+    "cover": "https://covers.openlibrary.org/b/id/9254423-L.jpg"
+  },
+  {
+    "title": "Dark Matter",
+    "author": "Blake Crouch",
+    "rating": 8.5,
+    "year": 2016,
+    "cover": "https://covers.openlibrary.org/b/id/7436634-L.jpg"
+  },
+  {
+    "title": "Timeline",
+    "author": "Michael Crichton",
+    "rating": 8.3,
+    "year": 1999,
+    "cover": "https://covers.openlibrary.org/b/id/12451613-L.jpg"
+  },
+  {
+    "title": "Ready Player One",
+    "author": "Ernest Cline",
+    "rating": 7.5,
+    "year": 2011,
+    "cover": "https://covers.openlibrary.org/b/id/8737626-L.jpg"
+  },
+  {
+    "title": "Eragon",
+    "author": "Christopher Paolini",
+    "rating": 7.4,
+    "year": 2002,
+    "cover": "https://covers.openlibrary.org/b/id/13921600-L.jpg"
+  },
+  {
+    "title": "Artemis",
+    "author": "Andy Weir",
+    "rating": 7.2,
+    "year": 2017,
+    "cover": "https://covers.openlibrary.org/b/id/8235551-L.jpg"
+  },
+  {
+    "title": "The Maze Runner",
+    "author": "James Dashner",
+    "rating": 7.1,
+    "year": 2009,
+    "cover": "https://covers.openlibrary.org/b/id/10464801-L.jpg"
+  },
+  {
+    "title": "Divergent",
+    "author": "Veronica Roth",
+    "rating": 6.6,
+    "year": 2011,
+    "cover": "https://covers.openlibrary.org/b/id/13274634-L.jpg"
+  }
+]

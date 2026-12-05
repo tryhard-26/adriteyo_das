@@ -614,5 +614,40 @@
     "studio": "Rocksteady Studios",
     "year": 2024,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/315210/library_600x900.jpg"
+  },
+  {
+    "title": "Dragon Age: Origins",
+    "rating": 8.8,
+    "studio": "BioWare",
+    "year": 2009,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/47810/library_600x900.jpg"
+  },
+  {
+    "title": "Dragon Age: Inquisition",
+    "rating": 8.8,
+    "studio": "BioWare",
+    "year": 2014,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222690/library_600x900.jpg"
+  },
+  {
+    "title": "Cities: Skylines",
+    "rating": 8.7,
+    "studio": "Colossal Order",
+    "year": 2015,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/255710/library_600x900.jpg"
+  },
+  {
+    "title": "Dragon Age II",
+    "rating": 7.4,
+    "studio": "BioWare",
+    "year": 2011,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238040/library_600x900.jpg"
+  },
+  {
+    "title": "Dragon Age: The Veilguard",
+    "rating": 5.6,
+    "studio": "BioWare",
+    "year": 2024,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1845910/library_600x900.jpg"
   }
 ]

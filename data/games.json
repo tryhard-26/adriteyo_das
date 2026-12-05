@@ -425,5 +425,194 @@
     "studio": "Daedalic Entertainment",
     "year": 2023,
     "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1265780/library_600x900.jpg"
+  },
+  {
+    "title": "Sekiro: Shadows Die Twice",
+    "rating": 9.2,
+    "studio": "FromSoftware",
+    "year": 2019,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/814380/library_600x900.jpg"
+  },
+  {
+    "title": "Dark Souls III",
+    "rating": 9.0,
+    "studio": "FromSoftware",
+    "year": 2016,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/library_600x900.jpg"
+  },
+  {
+    "title": "Kingdom Come: Deliverance",
+    "rating": 8.9,
+    "studio": "Warhorse Studios",
+    "year": 2018,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/379430/library_600x900.jpg"
+  },
+  {
+    "title": "Dark Souls: Remastered",
+    "rating": 8.8,
+    "studio": "FromSoftware",
+    "year": 2011,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570940/library_600x900.jpg"
+  },
+  {
+    "title": "Bloodborne",
+    "rating": 8.6,
+    "studio": "FromSoftware",
+    "year": 2015,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/68/Bloodborne_Cover_Wallpaper.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "title": "Forza Horizon 5",
+    "rating": 8.5,
+    "studio": "Playground Games",
+    "year": 2021,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1551360/library_600x900.jpg"
+  },
+  {
+    "title": "inFAMOUS Second Son",
+    "rating": 8.4,
+    "studio": "Sucker Punch Productions",
+    "year": 2014,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/3/34/Infamous_second_son_boxart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "title": "Demon's Souls",
+    "rating": 8.4,
+    "studio": "FromSoftware",
+    "year": 2020,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/11/Demons_Souls_remake_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "title": "Dark Souls II: Scholar of the First Sin",
+    "rating": 7.8,
+    "studio": "FromSoftware",
+    "year": 2014,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/335300/library_600x900.jpg"
+  },
+  {
+    "title": "Driveclub",
+    "rating": 6.5,
+    "studio": "Evolution Studios",
+    "year": 2014,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/6f/Driveclub_box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "title": "Disco Elysium: The Final Cut",
+    "rating": 9.3,
+    "studio": "ZA/UM",
+    "year": 2019,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/0d/Disco_Elysium_Poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "title": "Outer Wilds",
+    "rating": 9.2,
+    "studio": "Mobius Digital",
+    "year": 2019,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/753640/library_600x900.jpg"
+  },
+  {
+    "title": "Celeste",
+    "rating": 9.1,
+    "studio": "Maddy Makes Games",
+    "year": 2018,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/504230/library_600x900.jpg"
+  },
+  {
+    "title": "Stardew Valley",
+    "rating": 8.9,
+    "studio": "ConcernedApe",
+    "year": 2016,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/library_600x900.jpg"
+  },
+  {
+    "title": "Slay the Spire",
+    "rating": 8.8,
+    "studio": "Mega Crit",
+    "year": 2019,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2868840/library_600x900.jpg"
+  },
+  {
+    "title": "Dead Cells",
+    "rating": 8.7,
+    "studio": "Motion Twin",
+    "year": 2018,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/588650/library_600x900.jpg"
+  },
+  {
+    "title": "Subnautica",
+    "rating": 8.7,
+    "studio": "Unknown Worlds Entertainment",
+    "year": 2018,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1962700/library_600x900.jpg"
+  },
+  {
+    "title": "Cuphead",
+    "rating": 8.6,
+    "studio": "Studio MDHR",
+    "year": 2017,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/library_600x900.jpg"
+  },
+  {
+    "title": "Immortals Fenyx Rising",
+    "rating": 7.4,
+    "studio": "Ubisoft Quebec",
+    "year": 2020,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2221920/library_600x900.jpg"
+  },
+  {
+    "title": "Ghostwire: Tokyo",
+    "rating": 7.2,
+    "studio": "Tango Gameworks",
+    "year": 2022,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1475810/library_600x900.jpg"
+  },
+  {
+    "title": "Need for Speed Unbound",
+    "rating": 7.0,
+    "studio": "Criterion Games",
+    "year": 2022,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1846380/library_600x900.jpg"
+  },
+  {
+    "title": "Biomutant",
+    "rating": 6.4,
+    "studio": "Experiment 101",
+    "year": 2021,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1279750/header.jpg"
+  },
+  {
+    "title": "Gotham Knights",
+    "rating": 6.2,
+    "studio": "WB Games Montr\u00e9al",
+    "year": 2022,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1496790/library_600x900.jpg"
+  },
+  {
+    "title": "Forspoken",
+    "rating": 6.1,
+    "studio": "Luminous Productions",
+    "year": 2023,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1680880/library_600x900.jpg"
+  },
+  {
+    "title": "Anthem",
+    "rating": 6.1,
+    "studio": "BioWare",
+    "year": 2019,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/4/49/Cover_Art_of_Anthem.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "title": "Saints Row",
+    "rating": 6.0,
+    "studio": "Volition",
+    "year": 2022,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/742420/library_600x900.jpg"
+  },
+  {
+    "title": "Suicide Squad: Kill the Justice League",
+    "rating": 6.0,
+    "studio": "Rocksteady Studios",
+    "year": 2024,
+    "poster": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/315210/library_600x900.jpg"
   }
 ]

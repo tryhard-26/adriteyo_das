@@ -299,5 +299,117 @@
     "rating": 8.9,
     "year": 2008,
     "cover": "https://covers.openlibrary.org/b/id/6274739-L.jpg"
+  },
+  {
+    "title": "Contact",
+    "author": "Carl Sagan",
+    "rating": 9.1,
+    "year": 1985,
+    "cover": "https://covers.openlibrary.org/b/id/4143957-L.jpg"
+  },
+  {
+    "title": "2001: A Space Odyssey",
+    "author": "Arthur C. Clarke",
+    "rating": 9.1,
+    "year": 1968,
+    "cover": "https://covers.openlibrary.org/b/id/15170836-L.jpg"
+  },
+  {
+    "title": "Neuromancer",
+    "author": "William Gibson",
+    "rating": 9.0,
+    "year": 1984,
+    "cover": "https://covers.openlibrary.org/b/id/283860-L.jpg"
+  },
+  {
+    "title": "The Forever War",
+    "author": "Joe Haldeman",
+    "rating": 8.9,
+    "year": 1974,
+    "cover": "https://covers.openlibrary.org/b/id/10693768-L.jpg"
+  },
+  {
+    "title": "A Fire Upon the Deep",
+    "author": "Vernor Vinge",
+    "rating": 8.8,
+    "year": 1992,
+    "cover": "https://covers.openlibrary.org/b/id/9261466-L.jpg"
+  },
+  {
+    "title": "Dragon's Egg",
+    "author": "Robert L. Forward",
+    "rating": 8.5,
+    "year": 1980,
+    "cover": "https://covers.openlibrary.org/b/id/209771-L.jpg"
+  },
+  {
+    "title": "Tau Zero",
+    "author": "Poul Anderson",
+    "rating": 8.4,
+    "year": 1970,
+    "cover": "https://covers.openlibrary.org/b/id/380391-L.jpg"
+  },
+  {
+    "title": "The Lost World",
+    "author": "Michael Crichton",
+    "rating": 8.6,
+    "year": 1995,
+    "cover": "https://covers.openlibrary.org/b/id/10656102-L.jpg"
+  },
+  {
+    "title": "Congo",
+    "author": "Michael Crichton",
+    "rating": 8.1,
+    "year": 1980,
+    "cover": "https://covers.openlibrary.org/b/id/10653144-L.jpg"
+  },
+  {
+    "title": "Airframe",
+    "author": "Michael Crichton",
+    "rating": 8.0,
+    "year": 1996,
+    "cover": "https://covers.openlibrary.org/b/id/9253423-L.jpg"
+  },
+  {
+    "title": "The Terminal Man",
+    "author": "Michael Crichton",
+    "rating": 7.8,
+    "year": 1972,
+    "cover": "https://covers.openlibrary.org/b/id/9311837-L.jpg"
+  },
+  {
+    "title": "Next",
+    "author": "Michael Crichton",
+    "rating": 7.4,
+    "year": 2006,
+    "cover": "https://covers.openlibrary.org/b/id/10657368-L.jpg"
+  },
+  {
+    "title": "The Children of Hurin",
+    "author": "J.R.R. Tolkien",
+    "rating": 8.9,
+    "year": 2007,
+    "cover": "https://covers.openlibrary.org/b/id/8220298-L.jpg"
+  },
+  {
+    "title": "Unfinished Tales",
+    "author": "J.R.R. Tolkien",
+    "rating": 8.6,
+    "year": 1980,
+    "cover": "https://covers.openlibrary.org/b/id/9293458-L.jpg"
+  },
+  {
+    "title": "Beren and Luthien",
+    "author": "J.R.R. Tolkien",
+    "rating": 8.5,
+    "year": 2017,
+    "cover": "https://covers.openlibrary.org/b/id/12639912-L.jpg"
+  },
+  {
+    "title": "The Fall of Gondolin",
+    "author": "J.R.R. Tolkien",
+    "rating": 8.5,
+    "year": 2018,
+    "cover": "https://covers.openlibrary.org/b/id/12451486-L.jpg"
   }
 ]

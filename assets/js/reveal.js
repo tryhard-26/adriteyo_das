@@ -14,7 +14,7 @@ export function initReveal() {
         }
       });
     },
-    { threshold: 0.1 }
+    { threshold: 0.01 }
   );
 
   targets.forEach((target) => observer.observe(target));

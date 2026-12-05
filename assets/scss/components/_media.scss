@@ -12,6 +12,7 @@
 .media-card {
   display: flex;
   flex-direction: column;
+  min-width: 0;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   background: var(--surface);
@@ -73,12 +74,14 @@
   font-weight: 600;
   line-height: 1.3;
   color: var(--text);
+  overflow-wrap: break-word;
 }
 
 .media-card__author {
   font-size: 0.78rem;
   color: var(--text-muted);
   line-height: 1.35;
+  overflow-wrap: break-word;
 }
 
 .media-card__meta {
@@ -89,9 +92,17 @@
   padding-top: 0.35rem;
 }
 
-@media (max-width: 480px) {
+@media (max-width: 560px) {
   .media-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.85rem;
+  }
+
+  .media-card__body {
+    padding: 0.65rem 0.7rem;
+  }
+
+  .media-card__title {
+    font-size: 0.82rem;
   }
 }

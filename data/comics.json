@@ -348,5 +348,75 @@
     "rating": 4.5,
     "year": 2007,
     "cover": "https://upload.wikimedia.org/wikipedia/en/7/7c/Amazing_Spider-Man_545.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "title": "House of M",
+    "author": "Brian Michael Bendis & Olivier Coipel",
+    "rating": 7.6,
+    "year": 2005,
+    "cover": "https://covers.openlibrary.org/b/id/536069-L.jpg"
+  },
+  {
+    "title": "Dark Nights: Metal",
+    "author": "Scott Snyder & Greg Capullo",
+    "rating": 7.5,
+    "year": 2017,
+    "cover": "https://covers.openlibrary.org/b/id/8805716-L.jpg"
+  },
+  {
+    "title": "Batman: Zero Year",
+    "author": "Scott Snyder & Greg Capullo",
+    "rating": 7.5,
+    "year": 2013,
+    "cover": "https://covers.openlibrary.org/b/id/15270273-L.jpg"
+  },
+  {
+    "title": "Superman: Earth One",
+    "author": "J. Michael Straczynski & Shane Davis",
+    "rating": 7.4,
+    "year": 2010,
+    "cover": "https://covers.openlibrary.org/b/id/11883858-L.jpg"
+  },
+  {
+    "title": "Batman: Earth One",
+    "author": "Geoff Johns & Gary Frank",
+    "rating": 7.4,
+    "year": 2012,
+    "cover": "https://upload.wikimedia.org/wikipedia/en/3/3f/Batman-_Earth_One.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "title": "World War Hulk",
+    "author": "Greg Pak & John Romita Jr.",
+    "rating": 7.3,
+    "year": 2007,
+    "cover": "https://covers.openlibrary.org/b/id/2626130-L.jpg"
+  },
+  {
+    "title": "Fear Itself",
+    "author": "Matt Fraction & Stuart Immonen",
+    "rating": 6.8,
+    "year": 2011,
+    "cover": "https://covers.openlibrary.org/b/id/9267108-L.jpg"
+  },
+  {
+    "title": "Original Sin",
+    "author": "Jason Aaron & Mike Deodato",
+    "rating": 6.7,
+    "year": 2014,
+    "cover": "https://covers.openlibrary.org/b/id/10764360-L.jpg"
+  },
+  {
+    "title": "Age of Ultron",
+    "author": "Brian Michael Bendis & Bryan Hitch",
+    "rating": 6.6,
+    "year": 2013,
+    "cover": "https://covers.openlibrary.org/b/id/7524313-L.jpg"
+  },
+  {
+    "title": "Avengers & X-Men: AXIS",
+    "author": "Rick Remender & Adam Kubert",
+    "rating": 6.2,
+    "year": 2014,
+    "cover": "https://covers.openlibrary.org/b/id/12266104-L.jpg"
   }
 ]

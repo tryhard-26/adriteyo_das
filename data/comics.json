@@ -1,0 +1,191 @@
+[
+  {
+    "title": "Watchmen",
+    "author": "Alan Moore & Dave Gibbons",
+    "rating": 9.8,
+    "year": 1986,
+    "cover": "https://covers.openlibrary.org/b/id/7774899-L.jpg"
+  },
+  {
+    "title": "Batman: Year One",
+    "author": "Frank Miller & David Mazzucchelli",
+    "rating": 9.6,
+    "year": 1987,
+    "cover": "https://upload.wikimedia.org/wikipedia/en/b/b1/Batman_vol._1-404_%28January_1987%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "title": "Kingdom Come",
+    "author": "Mark Waid & Alex Ross",
+    "rating": 9.5,
+    "year": 1996,
+    "cover": "https://covers.openlibrary.org/b/id/798157-L.jpg"
+  },
+  {
+    "title": "All-Star Superman",
+    "author": "Grant Morrison & Frank Quitely",
+    "rating": 9.5,
+    "year": 2005,
+    "cover": "https://covers.openlibrary.org/b/id/11956378-L.jpg"
+  },
+  {
+    "title": "V for Vendetta",
+    "author": "Alan Moore & David Lloyd",
+    "rating": 9.4,
+    "year": 1988,
+    "cover": "https://covers.openlibrary.org/b/id/12293384-L.jpg"
+  },
+  {
+    "title": "The Sandman: Preludes & Nocturnes",
+    "author": "Neil Gaiman",
+    "rating": 9.3,
+    "year": 1989,
+    "cover": "https://upload.wikimedia.org/wikipedia/en/0/0a/Sandman_Preludes_and_Nocturnes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "title": "Maus",
+    "author": "Art Spiegelman",
+    "rating": 9.3,
+    "year": 1986,
+    "cover": "https://covers.openlibrary.org/b/id/10210168-L.jpg"
+  },
+  {
+    "title": "Batman: The Dark Knight Returns",
+    "author": "Frank Miller",
+    "rating": 9.2,
+    "year": 1986,
+    "cover": "https://upload.wikimedia.org/wikipedia/en/b/b2/Batman_The_Dark_Knight_Returns_1_%28February_1986%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "title": "Batman: The Long Halloween",
+    "author": "Jeph Loeb & Tim Sale",
+    "rating": 9.1,
+    "year": 1996,
+    "cover": "https://covers.openlibrary.org/b/id/14681206-L.jpg"
+  },
+  {
+    "title": "Saga, Vol. 1",
+    "author": "Brian K. Vaughan & Fiona Staples",
+    "rating": 9.0,
+    "year": 2012,
+    "cover": "https://covers.openlibrary.org/b/id/8765201-L.jpg"
+  },
+  {
+    "title": "Batman: The Killing Joke",
+    "author": "Alan Moore & Brian Bolland",
+    "rating": 8.9,
+    "year": 1988,
+    "cover": "https://covers.openlibrary.org/b/id/12926724-L.jpg"
+  },
+  {
+    "title": "Persepolis",
+    "author": "Marjane Satrapi",
+    "rating": 8.9,
+    "year": 2000,
+    "cover": "https://covers.openlibrary.org/b/id/12648921-L.jpg"
+  },
+  {
+    "title": "Daredevil: Born Again",
+    "author": "Frank Miller & David Mazzucchelli",
+    "rating": 8.9,
+    "year": 1986,
+    "cover": "https://covers.openlibrary.org/b/id/10472713-L.jpg"
+  },
+  {
+    "title": "Spider-Man: Kraven's Last Hunt",
+    "author": "J.M. DeMatteis & Mike Zeck",
+    "rating": 8.8,
+    "year": 1987,
+    "cover": "https://upload.wikimedia.org/wikipedia/en/b/b5/Spider294.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "title": "Superman: Red Son",
+    "author": "Mark Millar",
+    "rating": 8.7,
+    "year": 2003,
+    "cover": "https://covers.openlibrary.org/b/id/15272201-L.jpg"
+  },
+  {
+    "title": "Invincible, Vol. 1",
+    "author": "Robert Kirkman & Cory Walker",
+    "rating": 8.6,
+    "year": 2003,
+    "cover": "https://covers.openlibrary.org/b/id/844977-L.jpg"
+  },
+  {
+    "title": "Y: The Last Man, Vol. 1",
+    "author": "Brian K. Vaughan & Pia Guerra",
+    "rating": 8.5,
+    "year": 2002,
+    "cover": "https://covers.openlibrary.org/b/id/12293475-L.jpg"
+  },
+  {
+    "title": "Hellboy: Seed of Destruction",
+    "author": "Mike Mignola",
+    "rating": 8.4,
+    "year": 1994,
+    "cover": "https://covers.openlibrary.org/b/id/5273865-L.jpg"
+  },
+  {
+    "title": "Batman: Hush",
+    "author": "Jeph Loeb & Jim Lee",
+    "rating": 8.2,
+    "year": 2002,
+    "cover": "https://covers.openlibrary.org/b/id/749064-L.jpg"
+  },
+  {
+    "title": "Civil War",
+    "author": "Mark Millar & Steve McNiven",
+    "rating": 7.4,
+    "year": 2006,
+    "cover": "https://covers.openlibrary.org/b/id/536325-L.jpg"
+  },
+  {
+    "title": "Justice League: Origin",
+    "author": "Geoff Johns & Jim Lee",
+    "rating": 7.2,
+    "year": 2011,
+    "cover": "https://covers.openlibrary.org/b/id/15270947-L.jpg"
+  },
+  {
+    "title": "Batman: Three Jokers",
+    "author": "Geoff Johns & Jason Fabok",
+    "rating": 6.9,
+    "year": 2020,
+    "cover": "https://upload.wikimedia.org/wikipedia/en/7/77/Three_Jokers.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "title": "Avengers vs. X-Men",
+    "author": "Brian Michael Bendis et al.",
+    "rating": 6.6,
+    "year": 2012,
+    "cover": "https://covers.openlibrary.org/b/id/8459862-L.jpg"
+  },
+  {
+    "title": "Civil War II",
+    "author": "Brian Michael Bendis & David Marquez",
+    "rating": 5.4,
+    "year": 2016,
+    "cover": "https://covers.openlibrary.org/b/id/14322020-L.jpg"
+  },
+  {
+    "title": "Batman: The Dark Knight Strikes Again",
+    "author": "Frank Miller",
+    "rating": 4.9,
+    "year": 2001,
+    "cover": "https://upload.wikimedia.org/wikipedia/en/a/a8/BatmanDK2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "title": "All Star Batman & Robin, the Boy Wonder",
+    "author": "Frank Miller & Jim Lee",
+    "rating": 4.8,
+    "year": 2005,
+    "cover": "https://covers.openlibrary.org/b/id/11587360-L.jpg"
+  },
+  {
+    "title": "Ultimatum",
+    "author": "Jeph Loeb & David Finch",
+    "rating": 4.3,
+    "year": 2008,
+    "cover": "https://covers.openlibrary.org/b/id/8459399-L.jpg"
+  }
+]

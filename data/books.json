@@ -172,7 +172,7 @@
     "author": "Cixin Liu",
     "rating": 9.2,
     "year": 2008,
-    "cover": "https://covers.openlibrary.org/b/id/10526598-L.jpg"
+    "cover": "https://covers.openlibrary.org/b/id/5834051-L.jpg"
   },
   {
     "title": "Children of Time",
@@ -411,5 +411,593 @@
     "rating": 8.5,
     "year": 2018,
     "cover": "https://covers.openlibrary.org/b/id/12451486-L.jpg"
+  },
+  {
+    "title": "The Sea of Monsters",
+    "author": "Rick Riordan",
+    "rating": 8.4,
+    "year": 2006,
+    "cover": "https://covers.openlibrary.org/b/id/108909-L.jpg"
+  },
+  {
+    "title": "The Titan's Curse",
+    "author": "Rick Riordan",
+    "rating": 8.8,
+    "year": 2007,
+    "cover": "https://covers.openlibrary.org/b/id/14601475-L.jpg"
+  },
+  {
+    "title": "The Lost Hero",
+    "author": "Rick Riordan",
+    "rating": 8.4,
+    "year": 2010,
+    "cover": "https://covers.openlibrary.org/b/id/12848687-L.jpg"
+  },
+  {
+    "title": "The Son of Neptune",
+    "author": "Rick Riordan",
+    "rating": 8.9,
+    "year": 2011,
+    "cover": "https://covers.openlibrary.org/b/id/13012024-L.jpg"
+  },
+  {
+    "title": "The Mark of Athena",
+    "author": "Rick Riordan",
+    "rating": 9.0,
+    "year": 2012,
+    "cover": "https://covers.openlibrary.org/b/id/12848680-L.jpg"
+  },
+  {
+    "title": "The House of Hades",
+    "author": "Rick Riordan",
+    "rating": 9.1,
+    "year": 2013,
+    "cover": "https://covers.openlibrary.org/b/id/10837177-L.jpg"
+  },
+  {
+    "title": "The Blood of Olympus",
+    "author": "Rick Riordan",
+    "rating": 8.3,
+    "year": 2014,
+    "cover": "https://covers.openlibrary.org/b/id/7303498-L.jpg"
+  },
+  {
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J.K. Rowling",
+    "rating": 7.9,
+    "year": 1997,
+    "cover": "https://covers.openlibrary.org/b/id/15155833-L.jpg"
+  },
+  {
+    "title": "Harry Potter and the Chamber of Secrets",
+    "author": "J.K. Rowling",
+    "rating": 7.7,
+    "year": 1998,
+    "cover": "https://covers.openlibrary.org/b/id/15158664-L.jpg"
+  },
+  {
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "author": "J.K. Rowling",
+    "rating": 8.4,
+    "year": 1999,
+    "cover": "https://covers.openlibrary.org/b/id/10580435-L.jpg"
+  },
+  {
+    "title": "Harry Potter and the Goblet of Fire",
+    "author": "J.K. Rowling",
+    "rating": 8.3,
+    "year": 2000,
+    "cover": "https://covers.openlibrary.org/b/id/12059372-L.jpg"
+  },
+  {
+    "title": "Harry Potter and the Order of the Phoenix",
+    "author": "J.K. Rowling",
+    "rating": 7.8,
+    "year": 2003,
+    "cover": "https://covers.openlibrary.org/b/id/15158666-L.jpg"
+  },
+  {
+    "title": "Harry Potter and the Half-Blood Prince",
+    "author": "J.K. Rowling",
+    "rating": 8.1,
+    "year": 2005,
+    "cover": "https://covers.openlibrary.org/b/id/10716273-L.jpg"
+  },
+  {
+    "title": "Harry Potter and the Deathly Hallows",
+    "author": "J.K. Rowling",
+    "rating": 8.2,
+    "year": 2007,
+    "cover": "https://covers.openlibrary.org/b/id/15158660-L.jpg"
+  },
+  {
+    "title": "Harry Potter and the Cursed Child",
+    "author": "Jack Thorne & J.K. Rowling",
+    "rating": 4.2,
+    "year": 2016,
+    "cover": "https://covers.openlibrary.org/b/id/8763851-L.jpg"
+  },
+  {
+    "title": "The Hidden Oracle",
+    "author": "Rick Riordan",
+    "rating": 7.0,
+    "year": 2016,
+    "cover": "https://covers.openlibrary.org/b/id/7442820-L.jpg"
+  },
+  {
+    "title": "The Dark Prophecy",
+    "author": "Rick Riordan",
+    "rating": 6.9,
+    "year": 2017,
+    "cover": "https://covers.openlibrary.org/b/id/11807743-L.jpg"
+  },
+  {
+    "title": "The Burning Maze",
+    "author": "Rick Riordan",
+    "rating": 7.4,
+    "year": 2018,
+    "cover": "https://covers.openlibrary.org/b/id/8174272-L.jpg"
+  },
+  {
+    "title": "The Tyrant's Tomb",
+    "author": "Rick Riordan",
+    "rating": 7.5,
+    "year": 2019,
+    "cover": "https://covers.openlibrary.org/b/id/8788784-L.jpg"
+  },
+  {
+    "title": "The Tower of Nero",
+    "author": "Rick Riordan",
+    "rating": 7.8,
+    "year": 2020,
+    "cover": "https://covers.openlibrary.org/b/id/9945247-L.jpg"
+  },
+  {
+    "title": "Ball Lightning",
+    "author": "Cixin Liu",
+    "rating": 8.3,
+    "year": 2004,
+    "cover": "https://covers.openlibrary.org/b/id/2357180-L.jpg"
+  },
+  {
+    "title": "Foundation and Empire",
+    "author": "Isaac Asimov",
+    "rating": 8.9,
+    "year": 1952,
+    "cover": "https://covers.openlibrary.org/b/id/9300695-L.jpg"
+  },
+  {
+    "title": "Second Foundation",
+    "author": "Isaac Asimov",
+    "rating": 8.8,
+    "year": 1953,
+    "cover": "https://covers.openlibrary.org/b/id/9261324-L.jpg"
+  },
+  {
+    "title": "Foundation's Edge",
+    "author": "Isaac Asimov",
+    "rating": 8.1,
+    "year": 1982,
+    "cover": "https://covers.openlibrary.org/b/id/6700720-L.jpg"
+  },
+  {
+    "title": "Foundation and Earth",
+    "author": "Isaac Asimov",
+    "rating": 7.8,
+    "year": 1986,
+    "cover": "https://covers.openlibrary.org/b/id/9304027-L.jpg"
+  },
+  {
+    "title": "Prelude to Foundation",
+    "author": "Isaac Asimov",
+    "rating": 8.0,
+    "year": 1988,
+    "cover": "https://covers.openlibrary.org/b/id/12816973-L.jpg"
+  },
+  {
+    "title": "Forward the Foundation",
+    "author": "Isaac Asimov",
+    "rating": 8.1,
+    "year": 1993,
+    "cover": "https://covers.openlibrary.org/b/id/9300894-L.jpg"
+  },
+  {
+    "title": "Hyperion",
+    "author": "Dan Simmons",
+    "rating": 9.3,
+    "year": 1989,
+    "cover": "https://covers.openlibrary.org/b/id/380332-L.jpg"
+  },
+  {
+    "title": "The Fall of Hyperion",
+    "author": "Dan Simmons",
+    "rating": 9.1,
+    "year": 1990,
+    "cover": "https://covers.openlibrary.org/b/id/484900-L.jpg"
+  },
+  {
+    "title": "Endymion",
+    "author": "Dan Simmons",
+    "rating": 8.4,
+    "year": 1996,
+    "cover": "https://covers.openlibrary.org/b/id/975059-L.jpg"
+  },
+  {
+    "title": "The Rise of Endymion",
+    "author": "Dan Simmons",
+    "rating": 8.5,
+    "year": 1997,
+    "cover": "https://covers.openlibrary.org/b/id/4910012-L.jpg"
+  },
+  {
+    "title": "Kiss the Girls",
+    "author": "James Patterson",
+    "rating": 8.2,
+    "year": 1995,
+    "cover": "https://covers.openlibrary.org/b/id/535208-L.jpg"
+  },
+  {
+    "title": "Kill Alex Cross",
+    "author": "James Patterson",
+    "rating": 6.3,
+    "year": 2011,
+    "cover": "https://covers.openlibrary.org/b/id/7779168-L.jpg"
+  },
+  {
+    "title": "The Silent Patient",
+    "author": "Alex Michaelides",
+    "rating": 8.1,
+    "year": 2019,
+    "cover": "https://covers.openlibrary.org/b/id/9407338-L.jpg"
+  },
+  {
+    "title": "And Then There Were None",
+    "author": "Agatha Christie",
+    "rating": 9.2,
+    "year": 1939,
+    "cover": "https://covers.openlibrary.org/b/id/11172296-L.jpg"
+  },
+  {
+    "title": "The Murder of Roger Ackroyd",
+    "author": "Agatha Christie",
+    "rating": 9.1,
+    "year": 1926,
+    "cover": "https://covers.openlibrary.org/b/id/13151356-L.jpg"
+  },
+  {
+    "title": "Murder on the Orient Express",
+    "author": "Agatha Christie",
+    "rating": 9.0,
+    "year": 1934,
+    "cover": "https://covers.openlibrary.org/b/id/11100465-L.jpg"
+  },
+  {
+    "title": "The Hound of the Baskervilles",
+    "author": "Arthur Conan Doyle",
+    "rating": 9.1,
+    "year": 1902,
+    "cover": "https://covers.openlibrary.org/b/id/8063264-L.jpg"
+  },
+  {
+    "title": "A Study in Scarlet",
+    "author": "Arthur Conan Doyle",
+    "rating": 8.6,
+    "year": 1887,
+    "cover": "https://covers.openlibrary.org/b/id/13405534-L.jpg"
+  },
+  {
+    "title": "The Silence of the Lambs",
+    "author": "Thomas Harris",
+    "rating": 9.2,
+    "year": 1988,
+    "cover": "https://covers.openlibrary.org/b/id/8580475-L.jpg"
+  },
+  {
+    "title": "Red Dragon",
+    "author": "Thomas Harris",
+    "rating": 8.8,
+    "year": 1981,
+    "cover": "https://covers.openlibrary.org/b/id/6997898-L.jpg"
+  },
+  {
+    "title": "The Girl with the Dragon Tattoo",
+    "author": "Stieg Larsson",
+    "rating": 8.9,
+    "year": 2005,
+    "cover": "https://covers.openlibrary.org/b/id/15479019-L.jpg"
+  },
+  {
+    "title": "The Day of the Jackal",
+    "author": "Frederick Forsyth",
+    "rating": 8.8,
+    "year": 1971,
+    "cover": "https://covers.openlibrary.org/b/id/77394-L.jpg"
+  },
+  {
+    "title": "Gone Girl",
+    "author": "Gillian Flynn",
+    "rating": 8.7,
+    "year": 2012,
+    "cover": "https://covers.openlibrary.org/b/id/8368314-L.jpg"
+  },
+  {
+    "title": "Shutter Island",
+    "author": "Dennis Lehane",
+    "rating": 8.7,
+    "year": 2003,
+    "cover": "https://covers.openlibrary.org/b/id/28990-L.jpg"
+  },
+  {
+    "title": "The Big Sleep",
+    "author": "Raymond Chandler",
+    "rating": 8.6,
+    "year": 1939,
+    "cover": "https://covers.openlibrary.org/b/id/7268475-L.jpg"
+  },
+  {
+    "title": "The Maltese Falcon",
+    "author": "Dashiell Hammett",
+    "rating": 8.5,
+    "year": 1930,
+    "cover": "https://covers.openlibrary.org/b/id/998587-L.jpg"
+  },
+  {
+    "title": "Digital Fortress",
+    "author": "Dan Brown",
+    "rating": 7.4,
+    "year": 1998,
+    "cover": "https://covers.openlibrary.org/b/id/8396115-L.jpg"
+  },
+  {
+    "title": "Angels & Demons",
+    "author": "Dan Brown",
+    "rating": 8.5,
+    "year": 2000,
+    "cover": "https://covers.openlibrary.org/b/id/11408459-L.jpg"
+  },
+  {
+    "title": "Deception Point",
+    "author": "Dan Brown",
+    "rating": 7.7,
+    "year": 2001,
+    "cover": "https://covers.openlibrary.org/b/id/14553479-L.jpg"
+  },
+  {
+    "title": "The Da Vinci Code",
+    "author": "Dan Brown",
+    "rating": 8.6,
+    "year": 2003,
+    "cover": "https://covers.openlibrary.org/b/id/9255229-L.jpg"
+  },
+  {
+    "title": "The Lost Symbol",
+    "author": "Dan Brown",
+    "rating": 7.5,
+    "year": 2009,
+    "cover": "https://covers.openlibrary.org/b/id/8373389-L.jpg"
+  },
+  {
+    "title": "Inferno",
+    "author": "Dan Brown",
+    "rating": 8.1,
+    "year": 2013,
+    "cover": "https://covers.openlibrary.org/b/id/9322673-L.jpg"
+  },
+  {
+    "title": "Origin",
+    "author": "Dan Brown",
+    "rating": 7.6,
+    "year": 2017,
+    "cover": "https://covers.openlibrary.org/b/id/11013590-L.jpg"
+  },
+  {
+    "title": "The Secret of Secrets",
+    "author": "Dan Brown",
+    "rating": 7.8,
+    "year": 2025,
+    "cover": "https://covers.openlibrary.org/b/id/15200463-L.jpg"
+  },
+  {
+    "title": "Snow Crash",
+    "author": "Neal Stephenson",
+    "rating": 8.8,
+    "year": 1992,
+    "cover": "https://covers.openlibrary.org/b/id/392508-L.jpg"
+  },
+  {
+    "title": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "rating": 8.9,
+    "year": 1953,
+    "cover": "https://covers.openlibrary.org/b/id/12993656-L.jpg"
+  },
+  {
+    "title": "Altered Carbon",
+    "author": "Richard K. Morgan",
+    "rating": 8.6,
+    "year": 2002,
+    "cover": "https://covers.openlibrary.org/b/id/13223488-L.jpg"
+  },
+  {
+    "title": "Red Mars",
+    "author": "Kim Stanley Robinson",
+    "rating": 8.8,
+    "year": 1992,
+    "cover": "https://covers.openlibrary.org/b/id/382552-L.jpg"
+  },
+  {
+    "title": "The Count of Monte Cristo",
+    "author": "Alexandre Dumas",
+    "rating": 9.4,
+    "year": 1844,
+    "cover": "https://covers.openlibrary.org/b/id/8851690-L.jpg"
+  },
+  {
+    "title": "The Brothers Karamazov",
+    "author": "Fyodor Dostoevsky",
+    "rating": 9.5,
+    "year": 1880,
+    "cover": "https://covers.openlibrary.org/b/id/11263774-L.jpg"
+  },
+  {
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "rating": 9.4,
+    "year": 1866,
+    "cover": "https://covers.openlibrary.org/b/id/15183762-L.jpg"
+  },
+  {
+    "title": "Notes from Underground",
+    "author": "Fyodor Dostoevsky",
+    "rating": 8.9,
+    "year": 1864,
+    "cover": "https://covers.openlibrary.org/b/id/6908257-L.jpg"
+  },
+  {
+    "title": "The Idiot",
+    "author": "Fyodor Dostoevsky",
+    "rating": 8.8,
+    "year": 1869,
+    "cover": "https://covers.openlibrary.org/b/id/10249475-L.jpg"
+  },
+  {
+    "title": "Demons",
+    "author": "Fyodor Dostoevsky",
+    "rating": 8.7,
+    "year": 1872,
+    "cover": "https://covers.openlibrary.org/b/id/15220861-L.jpg"
+  },
+  {
+    "title": "1984",
+    "author": "George Orwell",
+    "rating": 9.3,
+    "year": 1949,
+    "cover": "https://covers.openlibrary.org/b/id/9267242-L.jpg"
+  },
+  {
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "rating": 9.0,
+    "year": 1945,
+    "cover": "https://covers.openlibrary.org/b/id/11261770-L.jpg"
+  },
+  {
+    "title": "Moby-Dick",
+    "author": "Herman Melville",
+    "rating": 8.7,
+    "year": 1851,
+    "cover": "https://covers.openlibrary.org/b/id/10544254-L.jpg"
+  },
+  {
+    "title": "The God of Small Things",
+    "author": "Arundhati Roy",
+    "rating": 8.8,
+    "year": 1997,
+    "cover": "https://covers.openlibrary.org/b/id/10513792-L.jpg"
+  },
+  {
+    "title": "The Lion, the Witch and the Wardrobe",
+    "author": "C.S. Lewis",
+    "rating": 8.7,
+    "year": 1950,
+    "cover": "https://covers.openlibrary.org/b/id/10626869-L.jpg"
+  },
+  {
+    "title": "Prince Caspian",
+    "author": "C.S. Lewis",
+    "rating": 8.1,
+    "year": 1951,
+    "cover": "https://covers.openlibrary.org/b/id/15328479-L.jpg"
+  },
+  {
+    "title": "The Voyage of the Dawn Treader",
+    "author": "C.S. Lewis",
+    "rating": 8.5,
+    "year": 1952,
+    "cover": "https://covers.openlibrary.org/b/id/9184719-L.jpg"
+  },
+  {
+    "title": "The Silver Chair",
+    "author": "C.S. Lewis",
+    "rating": 8.2,
+    "year": 1953,
+    "cover": "https://covers.openlibrary.org/b/id/6950992-L.jpg"
+  },
+  {
+    "title": "The Horse and His Boy",
+    "author": "C.S. Lewis",
+    "rating": 8.0,
+    "year": 1954,
+    "cover": "https://covers.openlibrary.org/b/id/15323929-L.jpg"
+  },
+  {
+    "title": "The Magician's Nephew",
+    "author": "C.S. Lewis",
+    "rating": 8.4,
+    "year": 1955,
+    "cover": "https://covers.openlibrary.org/b/id/1072931-L.jpg"
+  },
+  {
+    "title": "The Last Battle",
+    "author": "C.S. Lewis",
+    "rating": 7.9,
+    "year": 1956,
+    "cover": "https://covers.openlibrary.org/b/id/6529226-L.jpg"
+  },
+  {
+    "title": "Battlefield Earth",
+    "author": "L. Ron Hubbard",
+    "rating": 4.4,
+    "year": 1982,
+    "cover": "https://covers.openlibrary.org/b/id/866572-L.jpg"
+  },
+  {
+    "title": "Ready Player Two",
+    "author": "Ernest Cline",
+    "rating": 4.5,
+    "year": 2020,
+    "cover": "https://covers.openlibrary.org/b/id/10250001-L.jpg"
+  },
+  {
+    "title": "Twilight",
+    "author": "Stephenie Meyer",
+    "rating": 4.8,
+    "year": 2005,
+    "cover": "https://covers.openlibrary.org/b/id/12641977-L.jpg"
+  },
+  {
+    "title": "Allegiant",
+    "author": "Veronica Roth",
+    "rating": 5.1,
+    "year": 2013,
+    "cover": "https://covers.openlibrary.org/b/id/7276393-L.jpg"
+  },
+  {
+    "title": "Armada",
+    "author": "Ernest Cline",
+    "rating": 5.3,
+    "year": 2015,
+    "cover": "https://covers.openlibrary.org/b/id/7421644-L.jpg"
+  },
+  {
+    "title": "The Atlas Six",
+    "author": "Olivie Blake",
+    "rating": 5.4,
+    "year": 2020,
+    "cover": "https://covers.openlibrary.org/b/id/10862205-L.jpg"
+  },
+  {
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "rating": 5.5,
+    "year": 1988,
+    "cover": "https://covers.openlibrary.org/b/id/11556106-L.jpg"
+  },
+  {
+    "title": "Fourth Wing",
+    "author": "Rebecca Yarros",
+    "rating": 5.6,
+    "year": 2023,
+    "cover": "https://covers.openlibrary.org/b/id/14407898-L.jpg"
   }
 ]

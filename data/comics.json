@@ -187,5 +187,166 @@
     "rating": 4.3,
     "year": 2008,
     "cover": "https://covers.openlibrary.org/b/id/8459399-L.jpg"
+  },
+  {
+    "title": "From Hell",
+    "author": "Alan Moore & Eddie Campbell",
+    "rating": 9.1,
+    "year": 1999,
+    "cover": "https://covers.openlibrary.org/b/id/652474-L.jpg"
+  },
+  {
+    "title": "Saga of the Swamp Thing, Book One",
+    "author": "Alan Moore",
+    "rating": 9.1,
+    "year": 1984,
+    "cover": "https://upload.wikimedia.org/wikipedia/en/9/9d/Swamp_Thing_Vol_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "title": "Marvels",
+    "author": "Kurt Busiek & Alex Ross",
+    "rating": 9.0,
+    "year": 1994,
+    "cover": "https://covers.openlibrary.org/b/id/950586-L.jpg"
+  },
+  {
+    "title": "Batman: The Court of Owls",
+    "author": "Scott Snyder & Greg Capullo",
+    "rating": 9.0,
+    "year": 2012,
+    "cover": "https://covers.openlibrary.org/b/id/15271438-L.jpg"
+  },
+  {
+    "title": "Superman for All Seasons",
+    "author": "Jeph Loeb & Tim Sale",
+    "rating": 8.9,
+    "year": 1998,
+    "cover": "https://covers.openlibrary.org/b/id/798349-L.jpg"
+  },
+  {
+    "title": "Batman: Arkham Asylum",
+    "author": "Grant Morrison & Dave McKean",
+    "rating": 8.8,
+    "year": 1989,
+    "cover": "https://covers.openlibrary.org/b/id/9127935-L.jpg"
+  },
+  {
+    "title": "The Infinity Gauntlet",
+    "author": "Jim Starlin & George P\u00e9rez",
+    "rating": 8.8,
+    "year": 1991,
+    "cover": "https://covers.openlibrary.org/b/id/661375-L.jpg"
+  },
+  {
+    "title": "X-Men: Days of Future Past",
+    "author": "Chris Claremont & John Byrne",
+    "rating": 8.8,
+    "year": 1981,
+    "cover": "https://covers.openlibrary.org/b/id/8460052-L.jpg"
+  },
+  {
+    "title": "Batman: The Black Mirror",
+    "author": "Scott Snyder & Jock",
+    "rating": 8.8,
+    "year": 2011,
+    "cover": "https://covers.openlibrary.org/b/id/7381916-L.jpg"
+  },
+  {
+    "title": "Sin City: The Hard Goodbye",
+    "author": "Frank Miller",
+    "rating": 8.7,
+    "year": 1991,
+    "cover": "https://covers.openlibrary.org/b/id/13717040-L.jpg"
+  },
+  {
+    "title": "Preacher, Vol. 1: Gone to Texas",
+    "author": "Garth Ennis & Steve Dillon",
+    "rating": 8.7,
+    "year": 1995,
+    "cover": "https://upload.wikimedia.org/wikipedia/en/a/a8/Preacher56.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "title": "Transmetropolitan, Vol. 1: Back on the Street",
+    "author": "Warren Ellis & Darick Robertson",
+    "rating": 8.7,
+    "year": 1998,
+    "cover": "https://upload.wikimedia.org/wikipedia/en/4/43/Transmetropolitan_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "title": "Wolverine: Old Man Logan",
+    "author": "Mark Millar & Steve McNiven",
+    "rating": 8.6,
+    "year": 2008,
+    "cover": "https://covers.openlibrary.org/b/id/8459439-L.jpg"
+  },
+  {
+    "title": "Planet Hulk",
+    "author": "Greg Pak",
+    "rating": 8.6,
+    "year": 2006,
+    "cover": "https://covers.openlibrary.org/b/id/7394677-L.jpg"
+  },
+  {
+    "title": "Bone: Out from Boneville",
+    "author": "Jeff Smith",
+    "rating": 8.6,
+    "year": 1991,
+    "cover": "https://upload.wikimedia.org/wikipedia/en/7/78/Bone_Issue_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "title": "Scott Pilgrim's Precious Little Life",
+    "author": "Bryan Lee O'Malley",
+    "rating": 8.5,
+    "year": 2004,
+    "cover": "https://covers.openlibrary.org/b/id/960258-L.jpg"
+  },
+  {
+    "title": "Flashpoint",
+    "author": "Geoff Johns & Andy Kubert",
+    "rating": 7.6,
+    "year": 2011,
+    "cover": "https://covers.openlibrary.org/b/id/8765388-L.jpg"
+  },
+  {
+    "title": "Batman: Death of the Family",
+    "author": "Scott Snyder & Greg Capullo",
+    "rating": 7.5,
+    "year": 2013,
+    "cover": "https://covers.openlibrary.org/b/id/15272203-L.jpg"
+  },
+  {
+    "title": "Secret Invasion",
+    "author": "Brian Michael Bendis & Leinil Francis Yu",
+    "rating": 7.3,
+    "year": 2008,
+    "cover": "https://covers.openlibrary.org/b/id/12952046-L.jpg"
+  },
+  {
+    "title": "Deadpool Kills the Marvel Universe",
+    "author": "Cullen Bunn",
+    "rating": 7.0,
+    "year": 2012,
+    "cover": "https://covers.openlibrary.org/b/id/15261967-L.jpg"
+  },
+  {
+    "title": "Identity Crisis",
+    "author": "Brad Meltzer & Rags Morales",
+    "rating": 5.6,
+    "year": 2004,
+    "cover": "https://covers.openlibrary.org/b/id/749260-L.jpg"
+  },
+  {
+    "title": "Heroes in Crisis",
+    "author": "Tom King & Clay Mann",
+    "rating": 5.2,
+    "year": 2018,
+    "cover": "https://covers.openlibrary.org/b/id/8835920-L.jpg"
+  },
+  {
+    "title": "Spider-Man: One More Day",
+    "author": "J. Michael Straczynski & Joe Quesada",
+    "rating": 4.5,
+    "year": 2007,
+    "cover": "https://upload.wikimedia.org/wikipedia/en/7/7c/Amazing_Spider-Man_545.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   }
 ]
